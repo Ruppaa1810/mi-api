@@ -127,7 +127,7 @@ class PedidoController extends Controller
             }
         }
 
-        return response()->json($query->latest()->get(), 200);
+        return response()->json($query->latest('id')->get(), 200);   // del número de pedido más alto al más bajo
     }
 
     // Cambiar el estado de un pedido: CU-PP-A-002
@@ -196,7 +196,7 @@ class PedidoController extends Controller
     {
         $pedidos = $request->user()->pedidos()
             ->with('detalles.producto')
-            ->latest()                       // los más nuevos primero
+            ->latest('id')                   // los más nuevos primero (por número de pedido)
             ->get();
 
         return response()->json([
