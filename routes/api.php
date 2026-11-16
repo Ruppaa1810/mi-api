@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CategoriaController;
+use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\ImagenController;
 use App\Http\Controllers\MarcaController;
 use App\Http\Controllers\PedidoController;
@@ -55,6 +56,8 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::post('/productos/actualizar-precios', [ProductoController::class, 'actualizarPreciosMasivo']);
 
         Route::post('/imagenes', [ImagenController::class, 'store']);
+
+        Route::get('/dashboard', [DashboardController::class, 'index']);
 
         Route::get('/pedidos', [PedidoController::class, 'index']);
         Route::put('/pedidos/{id}/estado', [PedidoController::class, 'actualizarEstado']);
