@@ -7,6 +7,7 @@ use App\Http\Controllers\ImagenController;
 use App\Http\Controllers\MarcaController;
 use App\Http\Controllers\PedidoController;
 use App\Http\Controllers\ProductoController;
+use App\Http\Controllers\UsuarioController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -58,6 +59,8 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::post('/imagenes', [ImagenController::class, 'store']);
 
         Route::get('/dashboard', [DashboardController::class, 'index']);
+
+        Route::get('/usuarios', [UsuarioController::class, 'index']);
 
         Route::get('/pedidos', [PedidoController::class, 'index']);
         Route::put('/pedidos/{id}/estado', [PedidoController::class, 'actualizarEstado']);
