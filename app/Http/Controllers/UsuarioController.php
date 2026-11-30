@@ -24,4 +24,21 @@ class UsuarioController extends Controller
 
         return response()->json($usuarios);
     }
+
+    // El usuario logueado guarda su dirección de envío predeterminada
+    public function actualizarPerfil(Request $request)
+    {
+        $request->validate([
+            'direccion' => 'nullable|string|min:5|max:255',
+        ]);
+
+        $usuario = $request->user();
+        $usuario->direccion = $request->direccion;
+        $usuario->save();
+
+        return response()->json([
+            'message' => 'Perfil actualizado correctamente',
+            'data' => $usuario
+        ], 200);
+    }
 }

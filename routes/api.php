@@ -40,6 +40,8 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::middleware('role:Cliente|Administrador')->group(function () {
         Route::post('/pedidos', [PedidoController::class, 'store']);
         Route::get('/mis-pedidos', [PedidoController::class, 'misPedidos']);
+
+        Route::put('/perfil', [UsuarioController::class, 'actualizarPerfil']);
     });
 
     Route::middleware('role:Administrador')->group(function () {
