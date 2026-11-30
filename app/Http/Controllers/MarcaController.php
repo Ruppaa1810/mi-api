@@ -37,7 +37,7 @@ class MarcaController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al crear la marca.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -81,7 +81,7 @@ class MarcaController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al actualizar.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -109,7 +109,7 @@ class MarcaController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al eliminar la marca.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }

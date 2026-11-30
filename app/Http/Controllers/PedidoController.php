@@ -99,7 +99,7 @@ class PedidoController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al confirmar el pedido.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -186,7 +186,7 @@ class PedidoController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al actualizar el estado del pedido.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }

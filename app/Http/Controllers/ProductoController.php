@@ -52,7 +52,14 @@ class ProductoController extends Controller
             $query->orderBy('precio', 'asc');
         } elseif ($orden === 'precio_desc') {
             $query->orderBy('precio', 'desc');
+        } elseif ($orden === 'nombre_asc') {
+            $query->orderBy('nombre', 'asc');
+        } elseif ($orden === 'nombre_desc') {
+            $query->orderBy('nombre', 'desc');
         }
+
+        // Si no se eligió un orden (o hay empate) van por id, así no cambian de lugar entre pedidos
+        $query->orderBy('id');
 
         return response()->json($query->get(), 200);
     }
@@ -87,7 +94,7 @@ class ProductoController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al crear el producto.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -114,9 +121,10 @@ class ProductoController extends Controller
 
             $request->validate([
                 'nombre'        => 'required|string|max:255',
-                'precio'        => 'required|numeric',
+                'descripcion'   => 'nullable|string',
+                'precio'        => 'required|numeric|min:0',
                 'unidad_medida' => 'required|in:unidad,metro,kg,m2',
-                'stock'         => 'required|integer',
+                'stock'         => 'required|integer|min:0',
                 'estado'        => 'required|in:Activo,Inactivo', // Validación ENUM
                 'categoria_id'  => 'required|exists:categorias,id',
                 'marca_id'      => 'required|exists:marcas,id',
@@ -138,7 +146,7 @@ class ProductoController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al actualizar el producto.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -166,7 +174,7 @@ class ProductoController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al eliminar el producto.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -200,7 +208,7 @@ class ProductoController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al actualizar los precios.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }

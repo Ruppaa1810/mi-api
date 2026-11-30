@@ -36,7 +36,7 @@ class AuthController extends Controller
         } catch (ValidationException $e) {
             return response()->json($e->errors(), 400);
         } catch (Exception $e) {
-            return response()->json(['message' => $e->getMessage()], 500);
+            return response()->json(['message' => 'Error al registrar el usuario'], 500);
         }
     }
 

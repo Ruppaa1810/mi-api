@@ -38,7 +38,7 @@ class CategoriaController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al crear la categoría.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -83,7 +83,7 @@ class CategoriaController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al actualizar.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
@@ -111,7 +111,7 @@ class CategoriaController extends Controller
             return response()->json([
                 'success' => false,
                 'message' => 'Error al eliminar la categoría.',
-                'error'   => $e->getMessage()
+                //'error'   => $e->getMessage()
             ], 500);
         }
     }
