@@ -65,6 +65,7 @@ El seeder crea los roles, el administrador y algunos productos de ejemplo. Los c
 | GET | `/pedidos` | Todos los pedidos (filtros `estado` y `q`) |
 | PUT | `/pedidos/{id}/estado` | Cambia el estado de un pedido |
 | GET | `/usuarios` | Usuarios con su rol (filtro `q`) |
+| PUT | `/usuarios/{id}` | Modifica los datos básicos de un cliente |
 
 ## Pedidos y pagos
 
