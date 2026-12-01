@@ -63,6 +63,7 @@ Route::middleware('auth:sanctum')->group(function () {
         Route::get('/dashboard', [DashboardController::class, 'index']);
 
         Route::get('/usuarios', [UsuarioController::class, 'index']);
+        Route::put('/usuarios/{id}', [UsuarioController::class, 'update']);
 
         Route::get('/pedidos', [PedidoController::class, 'index']);
         Route::put('/pedidos/{id}/estado', [PedidoController::class, 'actualizarEstado']);
