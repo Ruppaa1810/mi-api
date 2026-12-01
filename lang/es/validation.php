@@ -13,6 +13,9 @@ return [
     'url' => 'El campo :attribute tiene que ser una URL válida.',
     'unique' => 'Ya existe un registro con ese :attribute.',
     'exists' => 'El valor de :attribute no existe.',
+    'gt' => [
+        'numeric' => 'El campo :attribute tiene que ser mayor que :value.',
+    ],
     'in' => 'El valor de :attribute no es válido.',
     'digits' => 'El campo :attribute tiene que tener :digits números.',
     'min' => [

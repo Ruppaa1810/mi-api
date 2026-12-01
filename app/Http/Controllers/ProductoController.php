@@ -69,8 +69,8 @@ class ProductoController extends Controller
         try {
             $request->validate([
                 'nombre'        => 'required|string|max:255',
-                'descripcion'   => 'nullable|string',
-                'precio'        => 'required|numeric|min:0',
+                'descripcion'   => 'required|string',
+                'precio'        => 'required|numeric|gt:0',
                 'unidad_medida' => 'required|in:unidad,metro,kg,m2',
                 'stock'         => 'required|integer|min:0',
                 'estado'        => 'required|in:Activo,Inactivo', // Validación ENUM
@@ -121,8 +121,8 @@ class ProductoController extends Controller
 
             $request->validate([
                 'nombre'        => 'required|string|max:255',
-                'descripcion'   => 'nullable|string',
-                'precio'        => 'required|numeric|min:0',
+                'descripcion'   => 'required|string',
+                'precio'        => 'required|numeric|gt:0',
                 'unidad_medida' => 'required|in:unidad,metro,kg,m2',
                 'stock'         => 'required|integer|min:0',
                 'estado'        => 'required|in:Activo,Inactivo', // Validación ENUM
