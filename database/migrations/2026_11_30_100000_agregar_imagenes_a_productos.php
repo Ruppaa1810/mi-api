@@ -7,7 +7,7 @@ return new class extends Migration
 {
     public function up(): void
     {
-        // Imágenes de ejemplo para cada producto (los créditos de las fotos están en el README del front)
+        // Imágenes de ejemplo para cada producto (los créditos de las fotos están en public/productos del front)
         $imagenes = [
             'Hierro Angulo 1 x 1/8 (Barra 6m)' => 'https://metalpoint-front.vercel.app/productos/angulo.svg',
             'Caño Estructural Cuadrado 40x40 (Espesor 1.6mm)' => 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/GI_Hollow.20161129_070225.jpg/500px-GI_Hollow.20161129_070225.jpg',
