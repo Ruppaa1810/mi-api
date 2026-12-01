@@ -30,7 +30,7 @@ class MetalurgicaSeeder extends Seeder
             'unidad_medida' => 'metro',
             'categoria_id' => $catPerfiles->id,
             'marca_id' => $acindar->id,
-            'imagen_url' => 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600'
+            'imagen_url' => 'https://metalpoint-front.vercel.app/productos/angulo.svg'
         ]);
 
         Producto::create([
@@ -41,7 +41,7 @@ class MetalurgicaSeeder extends Seeder
             'unidad_medida' => 'metro',
             'categoria_id' => $catPerfiles->id,
             'marca_id' => $acindar->id,
-            'imagen_url' => 'https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=600'
+            'imagen_url' => 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/GI_Hollow.20161129_070225.jpg/500px-GI_Hollow.20161129_070225.jpg'
         ]);
 
         Producto::create([
@@ -52,7 +52,7 @@ class MetalurgicaSeeder extends Seeder
             'unidad_medida' => 'unidad',
             'categoria_id' => $catCorte->id,
             'marca_id' => $sinpar->id,
-            'imagen_url' => 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=600'
+            'imagen_url' => 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flexible_Flap_Disc_D100mm.jpg/500px-Flexible_Flap_Disc_D100mm.jpg'
         ]);
 
         Producto::create([
@@ -63,7 +63,7 @@ class MetalurgicaSeeder extends Seeder
             'unidad_medida' => 'kg',
             'categoria_id' => $catSoldadura->id,
             'marca_id' => $conarco->id,
-            'imagen_url' => 'https://images.unsplash.com/photo-1560634951-92f13d3a229c?w=600'
+            'imagen_url' => 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Types_of_welding_electrode.jpg/500px-Types_of_welding_electrode.jpg'
         ]);
 
         Producto::create([
@@ -74,7 +74,7 @@ class MetalurgicaSeeder extends Seeder
             'unidad_medida' => 'unidad',
             'categoria_id' => $catEstructuras->id,
             'marca_id' => $generico->id,
-            'imagen_url' => 'https://images.unsplash.com/photo-1565428252355-3fdb3b3e3d8d?w=600'
+            'imagen_url' => 'https://metalpoint-front.vercel.app/productos/canasto.svg'
         ]);
     }
 }
